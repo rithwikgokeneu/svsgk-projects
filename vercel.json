@@ -1,17 +1,45 @@
 {
   "redirects": [
-    { "source": "/", "destination": "https://svsgkrealty.com/project/", "permanent": true },
-    { "source": "/svs-gk-homes/:path*", "destination": "https://svsgkrealty.com/ongoing-project/svs-gk-homes/", "permanent": true },
-    { "source": "/svs-gk-homes", "destination": "https://svsgkrealty.com/ongoing-project/svs-gk-homes/", "permanent": true },
-    { "source": "/deva-deva-dream-homes/:path*", "destination": "https://svsgkrealty.com/ongoing-project/deva-deva-dream-homes/", "permanent": true },
-    { "source": "/deva-deva-dream-homes", "destination": "https://svsgkrealty.com/ongoing-project/deva-deva-dream-homes/", "permanent": true },
-    { "source": "/svs-gk-county/:path*", "destination": "https://svsgkrealty.com/ongoing-project/svs-gk-county/", "permanent": true },
-    { "source": "/svs-gk-county", "destination": "https://svsgkrealty.com/ongoing-project/svs-gk-county/", "permanent": true },
-    { "source": "/kakatiya-vantage/:path*", "destination": "https://svsgkrealty.com/ongoing-project/kakatiya-vantage/", "permanent": true },
-    { "source": "/kakatiya-vantage", "destination": "https://svsgkrealty.com/ongoing-project/kakatiya-vantage/", "permanent": true },
-    { "source": "/((?!robots\\.txt$).*)", "destination": "https://svsgkrealty.com/project/", "permanent": true }
+    {
+      "source": "/",
+      "destination": "https://svsgkrealty.com/project/",
+      "permanent": true
+    },
+    {
+      "source": "/svs-gk-homes(/.*)?",
+      "destination": "https://svsgkrealty.com/ongoing-project/svs-gk-homes/",
+      "permanent": true
+    },
+    {
+      "source": "/deva-deva-dream-homes(/.*)?",
+      "destination": "https://svsgkrealty.com/ongoing-project/deva-deva-dream-homes/",
+      "permanent": true
+    },
+    {
+      "source": "/svs-gk-county(/.*)?",
+      "destination": "https://svsgkrealty.com/ongoing-project/svs-gk-county/",
+      "permanent": true
+    },
+    {
+      "source": "/kakatiya-vantage(/.*)?",
+      "destination": "https://svsgkrealty.com/ongoing-project/kakatiya-vantage/",
+      "permanent": true
+    },
+    {
+      "source": "/((?!robots\\.txt$).*)",
+      "destination": "https://svsgkrealty.com/project/",
+      "permanent": true
+    }
   ],
   "headers": [
-    { "source": "/(.*)", "headers": [ { "key": "X-Robots-Tag", "value": "noindex, follow" } ] }
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ]
+    }
   ]
 }
